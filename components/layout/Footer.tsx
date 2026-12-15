@@ -220,40 +220,40 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col justify-between gap-5 border-t border-white/10 py-7 text-xs text-white/35 md:flex-row md:items-center">
+       <div className="flex flex-col justify-between gap-5 border-t border-white/10 py-7 text-xs text-white/35 md:flex-row md:items-center">
 
-          <p>
-            © {new Date().getFullYear()} SaaS Studio. All rights reserved.
-          </p>
+  <p>
+    © 2026 SaaS Studio. All rights reserved.
+  </p>
 
-          <div className="flex flex-wrap items-center gap-6">
-            <Link
-              href="#privacy"
-              className="transition hover:text-white"
-            >
-              Privacy Policy
-            </Link>
+  <div className="flex flex-wrap items-center gap-6">
+    <Link
+      href="#privacy"
+      className="transition hover:text-white"
+    >
+      Privacy Policy
+    </Link>
 
-            <Link
-              href="#terms"
-              className="transition hover:text-white"
-            >
-              Terms & Conditions
-            </Link>
+    <Link
+      href="#terms"
+      className="transition hover:text-white"
+    >
+      Terms & Conditions
+    </Link>
 
-            <Link
-              href="#footer"
-              className="group flex items-center gap-2 transition hover:text-blue-400"
-            >
-              Back to top
+    <Link
+      href="#footer"
+      className="group flex items-center gap-2 transition hover:text-blue-400"
+    >
+      Back to top
 
-              <ArrowUpRight
-                size={14}
-                className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
-              />
-            </Link>
-          </div>
-        </div>
+      <ArrowUpRight
+        size={14}
+        className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
+      />
+    </Link>
+  </div>
+</div>
       </div>
     </footer>
   );
